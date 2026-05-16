@@ -1,0 +1,207 @@
+
+:root {
+  --VeryDarkGrayishBlue: hsl(217, 19%, 35%);
+  --DesaturatedDarkBlue: hsl(214, 17%, 51%);
+  --GrayishBlue: hsl(212, 23%, 69%);
+  --LightGrayishBlue: hsl(210, 46%, 95%);
+
+  --border-radius-10: 10px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    object-fit: cover;
+    
+}
+#homePage {
+    width: 100%;
+    height: 100vh;
+    background: var(--LightGrayishBlue);
+}
+#homePage .container {
+    width: 80%;
+    margin: auto;
+    padding: 6rem;
+}
+#homePage .container .side-left > img {
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: var(--border-radius-10);
+    border-bottom-left-radius: var(--border-radius-10);
+}
+#homePage .container .side-right {
+    background: white;
+    border-top-right-radius: var(--border-radius-10);
+    border-bottom-right-radius: var(--border-radius-10);
+    padding: 2rem;
+    font-size: 12px;
+}
+#homePage .container .side-right .title {
+    font-weight: 700;
+    max-width: 28rem;
+    margin-bottom: 0.5rem;
+}
+#homePage .container .side-right .description {
+    font-weight: 500;
+    color: var(--DesaturatedDarkBlue);
+}
+#homePage .container .side-right .footer {
+    margin-top: 0.7rem;
+    justify-content: space-between;
+}
+#homePage .container .side-right .footer .left img {
+    border-radius: 50%;
+    width: 2.5rem;
+}
+#homePage .container .side-right .footer .details {
+    margin-left: 0.7rem;
+}
+#homePage .container .side-right .footer .date {
+    color: var(--DesaturatedDarkBlue);
+}
+#homePage .container .side-right .footer .right {
+    background: var(--LightGrayishBlue);
+    color: var(--VeryDarkGrayishBlue);
+    padding: 0.4rem;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+#homePage .container .side-right .footer .right.active-color {
+    color: #fff;
+    background: var(--VeryDarkGrayishBlue);
+}
+#homePage .container .side-right .footer .right #visiablef {
+    display: none;
+}
+#homePage .container .side-right .footer .right #visiablef.active {
+    display: block;
+}
+#homePage .container .side-right .footer .right i {
+    cursor: pointer;
+}
+#homePage .container .side-right .footer .right .social-media {
+    color: #fff;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    position: absolute;
+    bottom: 16rem;
+    right: 10.6rem;
+    gap: 10px;
+    background: var(--VeryDarkGrayishBlue);
+    z-index: 1;
+}
+#homePage .container .side-right .footer .right .social-media > span {
+    color: var(--GrayishBlue);
+    letter-spacing: 4px;
+}
+#homePage .container .side-right .footer .right .social-media a > i {
+    font-size: 16px;
+    color: #fff;
+}
+#homePage .container .side-right .footer .right .triangle {
+    background: var(--VeryDarkGrayishBlue);
+    width: 2.5rem;
+    height: 2.5rem;
+    position: absolute;
+    bottom: 15.75rem;
+    right: 15.5rem;
+    rotate: 140deg;
+    z-index: 0;
+}
+
+/* FrameWork */
+.flex {
+    display: flex;
+}
+.flexAIce {
+    display: flex;
+    align-items: center;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    #homePage {
+        height: auto;
+        padding: 2rem 0;
+    }
+
+    #homePage .container {
+        display: block;
+        width: 90%;
+        padding: 0;
+    }
+
+    /* LEFT IMAGE */
+
+    #homePage .container .side-left > img {
+        width: 100%;
+        height: 250px;
+
+        border-top-left-radius: var(--border-radius-10);
+        border-top-right-radius: var(--border-radius-10);
+
+        border-bottom-left-radius: 0;
+    }
+
+    /* RIGHT CONTENT */
+
+    #homePage .container .side-right {
+
+        border-top-right-radius: 0;
+
+        border-bottom-left-radius: var(--border-radius-10);
+        border-bottom-right-radius: var(--border-radius-10);
+
+        padding: 1.5rem;
+    }
+
+    /* TITLE */
+
+    #homePage .container .side-right .title h1 {
+        font-size: 1.1rem;
+        line-height: 1.5rem;
+    }
+
+    /* DESCRIPTION */
+
+    #homePage .container .side-right .description p {
+        font-size: 0.9rem;
+        line-height: 1.5rem;
+    }
+
+    /* FOOTER */
+
+    #homePage .container .side-right .footer {
+        margin-top: 1.5rem;
+    }
+
+    /* SHARE BOX */
+
+    /* شكل زر الشير عند الضغط */
+    #homePage .container .side-right .footer .right.active-mobile {
+        background: var(--DesaturatedDarkBlue);
+        color: white;
+        border-radius: 50%;
+    }
+
+    #homePage .container .side-right .footer .right .social-media {
+        right: 1.2rem;
+        bottom: -4.3rem;
+        padding: 1rem 1.5rem;
+        width: 90%;
+        height: 4rem;
+        border-top-left-radius: 0px;
+        border-top-right-radius: 0px;
+    }
+
+    /* TRIANGLE */
+
+    #homePage .container .side-right .footer .right .triangle {
+        display: none;
+    }
+
+}
